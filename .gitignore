@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+config/database.php
+
+# Respaldos
+backups/
+*.sql.gz
+*backup*.sql
+usuarios_permisos.txt
+
+# Archivos del sistema
+.DS_Store
+
+# Registros
+*.log
+# Proteccion adicional
+config/mysql-backup.cnf
+biblioteca_*.sql
